@@ -59,7 +59,7 @@ export const CarritoProvider = ({ children }) => {
     
       const payload = { productos: carrito };
       
-      const res = await fetch("http://localhost:5000/api/cart", {
+      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),

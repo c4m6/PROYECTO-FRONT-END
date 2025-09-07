@@ -41,12 +41,12 @@ const ModalCarrito = ({ mostrarModal, toggleModal }) => {
   try {
     const payload = {
       productos: carrito.map(item => ({
-        productId: item._id || item.id,  // usa el id de Mongo
+        productId: item._id || item.id,  
         cantidad: item.cantidad
       }))
     };
 
-    const res = await fetch("http://localhost:5000/api/cart", {
+    const res = await fetch("https://proyecto-back-end-la88.onrender.com/api", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),

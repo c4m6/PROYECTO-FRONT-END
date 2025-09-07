@@ -69,7 +69,6 @@ const Alta = () => {
       }
     }
 
-    // Revalidación manual extra
     if (
       formulario.edadDesde &&
       formulario.edadHasta &&
@@ -88,7 +87,7 @@ const Alta = () => {
 
     if (!validarTodo()) return;
 
-    fetch("https://686ac03ae559eba90870d2bb.mockapi.io/productos", {
+    fetch("https://proyecto-back-end-la88.onrender.com/api", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(formulario),
