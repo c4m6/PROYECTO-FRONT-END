@@ -87,7 +87,7 @@ const Alta = () => {
 
     if (!validarTodo()) return;
 
-    fetch("https://proyecto-back-end-la88.onrender.com/api", {
+    fetch("https://proyecto-back-end-la88.onrender.com/api/products", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(formulario),

@@ -46,7 +46,7 @@ const ModalCarrito = ({ mostrarModal, toggleModal }) => {
       }))
     };
 
-    const res = await fetch("https://proyecto-back-end-la88.onrender.com/api", {
+    const res = await fetch("https://proyecto-back-end-la88.onrender.com/api/cart", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),

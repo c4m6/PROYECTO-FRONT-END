@@ -9,7 +9,7 @@ export const ProductosProvider = ({ children }) => {
 
   const obtenerProductos = async () => {
     try {
-      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api");
+      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api/products");
       const data = await res.json();
       setProductos(data);
     } catch (error) {
@@ -21,7 +21,7 @@ export const ProductosProvider = ({ children }) => {
 
   const agregarProducto = async (nuevoProducto) => {
     try {
-      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api", {
+      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api/products", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(nuevoProducto),
@@ -55,7 +55,7 @@ export const ProductosProvider = ({ children }) => {
   
   const guardarCarrito = async () => {
     try {
-      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api", {
+      const res = await fetch("https://proyecto-back-end-la88.onrender.com/api/cart", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
